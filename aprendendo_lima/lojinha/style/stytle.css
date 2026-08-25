@@ -1,0 +1,88 @@
+body{
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    border: 3px solid white;
+    margin: 20px;
+    padding: 15px;
+}
+
+body:hover{
+    background-color: gray;
+    transition: 0.5s;
+    transform: scale(1.02);
+}
+
+h1{
+    background-color: rgba(174, 167, 167, 0.361);
+    color: black;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 20px;
+    border: 3px solid white;
+    border-color: rgb(2, 2, 2);
+}
+
+h1:hover{
+    color: white;
+    transition: 0.5s;
+    transform: scale(1.05);
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+img{
+    border-radius: 20px;
+    margin: 10px;
+    border: 3px solid white;
+    border-color: rgb(2, 2, 2);
+}
+
+article{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.pocoes{
+    text-align: center;
+    background-color: rgba(174, 167, 167, 0.361);
+    border-radius: 20px;
+    padding: 10px;
+    margin: 20px;
+    border: 3px solid white;
+    border-color: rgb(2, 2, 2);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    height: 400px;
+}
+
+.pocoes:hover{
+    background-color: rgba(174, 167, 167, 0.561);
+    transition: 0.5s;
+    transform: scale(1.02);
+}
+
+button{
+    background-color: rgba(25, 20, 20, 0.361);
+    color: black;
+    border: none ;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}   
+
+button:hover{
+    background-color: rgba(25, 20, 20, 0.561);
+    transition: 0.5s;
+    transform: scale(1.05);
+}
